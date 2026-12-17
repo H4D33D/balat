@@ -1,0 +1,86 @@
+<svg viewBox="0 0 420 600" xmlns="http://www.w3.org/2000/svg">
+  <metadata>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dc="http://purl.org/dc/elements/1.1/">
+      <rdf:Description>
+        <dc:title>Khalid ibn al-Walid Mosque, Arcade - Homs, Syria</dc:title>
+        <dc:creator>H4D33D</dc:creator>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
+
+  <defs>
+    <clipPath id="front-wall">
+      <path d="M 0 0 H 420 V 240 H 399 A 212.3 212.3 0 0 0 210 29 A 212.3 212.3 0 0 0 21 240 H 0 Z"/>
+    </clipPath>
+    <linearGradient id="arch-shadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="black" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="black" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- canvas background -->
+  <rect width="420" height="600" fill="white"/>
+
+  <!-- top 3/4: background wall, 23 horizontal stripes (12 black), black first and last -->
+  <g fill="black">
+    <rect y="0" width="420" height="19.57"/>
+    <rect y="39.13" width="420" height="19.57"/>
+    <rect y="78.26" width="420" height="19.57"/>
+    <rect y="117.39" width="420" height="19.57"/>
+    <rect y="156.52" width="420" height="19.57"/>
+    <rect y="195.65" width="420" height="19.57"/>
+    <rect y="234.78" width="420" height="19.57"/>
+    <rect y="273.91" width="420" height="19.57"/>
+    <rect y="313.04" width="420" height="19.57"/>
+    <rect y="352.17" width="420" height="19.57"/>
+    <rect y="391.3" width="420" height="19.57"/>
+    <rect y="430.43" width="420" height="19.57"/>
+  </g>
+
+  <!-- thin white dividor between the wall and the floor -->
+  <rect x="0" y="450" width="420" height="4" fill="white"/>
+
+  <!-- floor: striped square rings, 20 thick, black on the outside, running off the bottom of the page -->
+  <g>
+    <rect x="0" y="454" width="420" height="380" fill="black"/>
+    <rect x="20" y="474" width="380" height="340" fill="white"/>
+    <rect x="40" y="494" width="340" height="300" fill="black"/>
+    <rect x="60" y="514" width="300" height="260" fill="white"/>
+    <rect x="80" y="534" width="260" height="220" fill="black"/>
+    <rect x="100" y="554" width="220" height="180" fill="white"/>
+    <rect x="120" y="574" width="180" height="140" fill="black"/>
+    <rect x="140" y="594" width="140" height="100" fill="white"/>
+  </g>
+
+  <!-- gradient shadow: square bewtween arch and wall -->
+  <rect x="0" y="0" width="420" height="450" fill="url(#arch-shadow)"/>
+
+  <!-- arch: the arch and its stripes (29 stripes, white at both ends and at the top) -->
+  <g clip-path="url(#front-wall)">
+    <rect x="0" y="0" width="420" height="240" fill="white"/>
+    <g fill="black">
+      <path d="M 22.1 218.6 L 17.5 218.2 L 0 218.2 L 0 196.4 L 19.7 196.4 L 25.3 197.5 A 212.3 212.3 0 0 0 22.1 218.6 Z"/>
+      <path d="M 30.6 176.8 L 23.4 174.5 L 0 174.5 L 0 152.7 L 28.6 152.7 L 38 156.7 A 212.3 212.3 0 0 0 30.6 176.8 Z"/>
+      <path d="M 47.4 137.5 L 35.4 130.9 L 0 130.9 L 0 109.1 L 43.8 109.1 L 58.6 119.3 A 212.3 212.3 0 0 0 47.4 137.5 Z"/>
+      <path d="M 71.6 102.4 L 53.9 87.3 L 0 87.3 L 0 65.5 L 65.8 65.5 L 86.3 86.8 A 212.3 212.3 0 0 0 71.6 102.4 Z"/>
+      <path d="M 102.5 72.8 L 79.6 43.6 L 0 43.6 L 0 21.8 L 95.5 21.8 L 119.9 60.5 A 212.3 212.3 0 0 0 102.5 72.8 Z"/>
+      <path d="M 138.6 50 L 113.6 0 L 142.5 0 L 158.1 41.5 A 212.3 212.3 0 0 0 138.6 50 Z"/>
+      <path d="M 178.5 34.9 L 169.2 0 L 194.5 0 L 199.4 30.4 A 212.3 212.3 0 0 0 178.5 34.9 Z"/>
+      <path d="M 220.6 30.4 L 225.5 0 L 250.8 0 L 241.5 34.9 A 212.3 212.3 0 0 0 220.6 30.4 Z"/>
+      <path d="M 261.9 41.5 L 277.5 0 L 306.4 0 L 281.4 50 A 212.3 212.3 0 0 0 261.9 41.5 Z"/>
+      <path d="M 300.1 60.5 L 324.5 21.8 L 420 21.8 L 420 43.6 L 340.4 43.6 L 317.5 72.8 A 212.3 212.3 0 0 0 300.1 60.5 Z"/>
+      <path d="M 333.7 86.8 L 354.2 65.5 L 420 65.5 L 420 87.3 L 366.1 87.3 L 348.4 102.4 A 212.3 212.3 0 0 0 333.7 86.8 Z"/>
+      <path d="M 361.4 119.3 L 376.2 109.1 L 420 109.1 L 420 130.9 L 384.6 130.9 L 372.6 137.5 A 212.3 212.3 0 0 0 361.4 119.3 Z"/>
+      <path d="M 382 156.7 L 391.4 152.7 L 420 152.7 L 420 174.5 L 396.6 174.5 L 389.4 176.8 A 212.3 212.3 0 0 0 382 156.7 Z"/>
+      <path d="M 394.7 197.5 L 400.3 196.4 L 420 196.4 L 420 218.2 L 402.5 218.2 L 397.9 218.6 A 212.3 212.3 0 0 0 394.7 197.5 Z"/>
+    </g>
+  </g>
+
+  <!-- arch outline: thin white edge around the arch opening -->
+  <path d="M 21 240 A 212.3 212.3 0 0 1 210 29 A 212.3 212.3 0 0 1 399 240" fill="none" stroke="white" stroke-width="6"/>
+
+  <!-- columns of arch: at each edge -->
+  <rect x="0" y="240" width="14" height="210" fill="white"/>
+  <rect x="406" y="240" width="14" height="210" fill="white"/>
+</svg>
